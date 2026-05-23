@@ -11,7 +11,7 @@
 - 🔭 Currently working on: Data Science & Full Stack Projects  
 - 🌱 Learning: Machine Learning, Django, MERN Stack  
 - 👨‍💻 All of my projects are available here on GitHub  
-- 📫 Reach me at: your-email@example.com  
+- 📫 Reach me at: felixmugambi001@gmail.com  
 - ⚡ Fun fact: I love combining data + technology to solve real world problems  
 
 ---
